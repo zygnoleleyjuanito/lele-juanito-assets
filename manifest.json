@@ -146,6 +146,48 @@
         "description": "Canasta artesanal mexicana repleta de flores de primavera, colibríes y mariposas."
       }
     ],
+    "dia_nino": [
+      {
+        "id": "dia_nino_lele_01",
+        "title": "Lele con Rehilete y Globos",
+        "character": "lele",
+        "category": "Día del Niño",
+        "path": "seasons/04_dia_nino/dia_nino_lele_01.jpg",
+        "description": "Muñeca Lele celebrando el Día del Niño con un tradicional rehilete mexicano y globos."
+      },
+      {
+        "id": "dia_nino_juanito_01",
+        "title": "Juanito Jugando con Trompo y Balero",
+        "character": "juanito",
+        "category": "Día del Niño",
+        "path": "seasons/04_dia_nino/dia_nino_juanito_01.jpg",
+        "description": "Juanito divirtiéndose con juguetes tradicionales mexicanos de madera: trompo, balero y yoyo."
+      },
+      {
+        "id": "dia_nino_especial_01",
+        "title": "Lele y Juanito en Fiesta de Globos",
+        "character": "especial",
+        "category": "Día del Niño",
+        "path": "seasons/04_dia_nino/dia_nino_especial_01.jpg",
+        "description": "Lele y Juanito saltando de alegría bajo papel picado, globos y serpentinas festivas."
+      },
+      {
+        "id": "dia_nino_lele_02",
+        "title": "Lele en su Caballito de Madera",
+        "character": "lele",
+        "category": "Día del Niño",
+        "path": "seasons/04_dia_nino/dia_nino_lele_02.jpg",
+        "description": "Muñeca Lele montando un caballito mecedor artesanal con bloques de juguete y pelota."
+      },
+      {
+        "id": "dia_nino_especial_02",
+        "title": "Lele y Juanito con Piñata y Dulces",
+        "character": "especial",
+        "category": "Día del Niño",
+        "path": "seasons/04_dia_nino/dia_nino_especial_02.jpg",
+        "description": "Lele y Juanito festejando bajo una piñata de siete picos con dulces, paletas y tambor."
+      }
+    ],
     "dia_madres": [
       {
         "id": "dia_madres_lele_01",
