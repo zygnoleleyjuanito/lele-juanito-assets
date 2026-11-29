@@ -2,7 +2,7 @@
   "version": 1,
   "app": "Lele y Juanito Colorear México",
   "base_cdn": "https://zygnoleleyjuanito.github.io/lele-juanito-assets/",
-  "last_updated": "2026-11-08",
+  "last_updated": "2026-11-29",
   "seasons": {
     "reyes_magos": [
       {
@@ -102,6 +102,48 @@
         "category": "Amor y Amistad",
         "path": "seasons/02_amor_amistad/amor_amistad_juanito_02.jpg",
         "description": "Juanito entonando alegres melodías con su guitarrita de madera."
+      }
+    ],
+    "primavera": [
+      {
+        "id": "primavera_lele_01",
+        "title": "Lele y las Mariposas Monarca",
+        "character": "lele",
+        "category": "Primavera",
+        "path": "seasons/03_primavera/primavera_lele_01.jpg",
+        "description": "Muñeca Lele rodeada de mariposas monarca y flores primaverales."
+      },
+      {
+        "id": "primavera_juanito_01",
+        "title": "Juanito Regando las Flores",
+        "character": "juanito",
+        "category": "Primavera",
+        "path": "seasons/03_primavera/primavera_juanito_01.jpg",
+        "description": "Juanito cuidando un jardín mexicano con su regadera y colibríes."
+      },
+      {
+        "id": "primavera_especial_01",
+        "title": "Lele y Juanito en el Jardín",
+        "character": "especial",
+        "category": "Primavera",
+        "path": "seasons/03_primavera/primavera_especial_01.jpg",
+        "description": "Lele y Juanito celebrando la primavera bajo un alegre arcoíris y flores."
+      },
+      {
+        "id": "primavera_lele_02",
+        "title": "Lele con Corona de Flores",
+        "character": "lele",
+        "category": "Primavera",
+        "path": "seasons/03_primavera/primavera_lele_02.jpg",
+        "description": "Lele luciendo una hermosa corona floral rodeada de abejitas y girasoles."
+      },
+      {
+        "id": "primavera_especial_02",
+        "title": "Canasta de Flores y Colibríes",
+        "character": "especial",
+        "category": "Primavera",
+        "path": "seasons/03_primavera/primavera_especial_02.jpg",
+        "description": "Canasta artesanal mexicana repleta de flores de primavera, colibríes y mariposas."
       }
     ],
     "dia_madres": [
