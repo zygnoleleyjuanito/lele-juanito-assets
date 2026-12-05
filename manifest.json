@@ -2,7 +2,7 @@
   "version": 1,
   "app": "Lele y Juanito Colorear México",
   "base_cdn": "https://zygnoleleyjuanito.github.io/lele-juanito-assets/",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-05",
   "seasons": {
     "reyes_magos": [
       {
@@ -404,6 +404,48 @@
         "category": "Vacaciones de Verano",
         "path": "seasons/07_verano/verano_especial_04.jpg",
         "description": "Lele y Juanito compartiendo deliciosas aguas frescas de horchata, jamaica y limón."
+      }
+    ],
+    "mes_patrio": [
+      {
+        "id": "mes_patrio_lele_01",
+        "title": "Lele con Bandera de México",
+        "character": "lele",
+        "category": "Mes Patrio",
+        "path": "seasons/07_mes_patrio/mes_patrio_lele_01.jpg",
+        "description": "Muñeca Lele ondeando con orgullo la bandera mexicana rodeada de estrellas festivas."
+      },
+      {
+        "id": "mes_patrio_juanito_01",
+        "title": "Juanito Mariachi con Guitarra",
+        "character": "juanito",
+        "category": "Mes Patrio",
+        "path": "seasons/07_mes_patrio/mes_patrio_juanito_01.jpg",
+        "description": "Juanito vestido de charro tocando alegres melodías mexicanas con su guitarra."
+      },
+      {
+        "id": "mes_patrio_especial_01",
+        "title": "Lele y Juanito en el Grito",
+        "character": "especial",
+        "category": "Mes Patrio",
+        "path": "seasons/07_mes_patrio/mes_patrio_especial_01.jpg",
+        "description": "Lele y Juanito celebrando las Fiestas Patrias bajo papel picado con campana y fuegos artificiales."
+      },
+      {
+        "id": "mes_patrio_lele_02",
+        "title": "Lele Bailando Jarabe Tapatío",
+        "character": "lele",
+        "category": "Mes Patrio",
+        "path": "seasons/07_mes_patrio/mes_patrio_lele_02.jpg",
+        "description": "Muñeca Lele bailando alegremente el tradicional jarabe tapatío con su falda folklórica y sombrero."
+      },
+      {
+        "id": "mes_patrio_especial_02",
+        "title": "Mesa de Antojitos y Fiesta Patria",
+        "character": "especial",
+        "category": "Mes Patrio",
+        "path": "seasons/07_mes_patrio/mes_patrio_especial_02.jpg",
+        "description": "Celebración mexicana con tacos, molcajete, agua fresca, sombrero charro, maracas, matraca y piñata."
       }
     ]
   }
