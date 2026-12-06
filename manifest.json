@@ -2,7 +2,7 @@
   "version": 1,
   "app": "Lele y Juanito Colorear México",
   "base_cdn": "https://zygnoleleyjuanito.github.io/lele-juanito-assets/",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "seasons": {
     "reyes_magos": [
       {
@@ -312,6 +312,46 @@
         "category": "Día de Muertos",
         "path": "seasons/08_dia_muertos/dia_muertos_especial_02.jpg",
         "description": "Tradicional pan de muerto con azúcar y rica taza de chocolate caliente."
+      },
+      {
+        "id": "dia_muertos_lele_02",
+        "title": "Lele con Calaverita de Azúcar",
+        "character": "lele",
+        "category": "Día de Muertos",
+        "path": "seasons/08_dia_muertos/dia_muertos_lele_02.jpg",
+        "description": "Muñeca Lele sosteniendo una alegre calaverita de azúcar rodeada de flores de cempasúchil y veladora."
+      },
+      {
+        "id": "dia_muertos_juanito_02",
+        "title": "Juanito con Cempasúchil y Farolito",
+        "character": "juanito",
+        "category": "Día de Muertos",
+        "path": "seasons/08_dia_muertos/dia_muertos_juanito_02.jpg",
+        "description": "Juanito llevando una canasta de cempasúchil y un farolito de vela junto a un tierno perrito xoloitzcuintle."
+      },
+      {
+        "id": "dia_muertos_especial_03",
+        "title": "Lele y Juanito en la Ofrenda",
+        "character": "especial",
+        "category": "Día de Muertos",
+        "path": "seasons/08_dia_muertos/dia_muertos_especial_03.jpg",
+        "description": "Lele y Juanito preparando la ofrenda de Día de Muertos con pan de muerto, veladoras, cempasúchil y papel picado."
+      },
+      {
+        "id": "dia_muertos_especial_04",
+        "title": "Alebrije Mágico y Mariposas Monarca",
+        "character": "especial",
+        "category": "Día de Muertos",
+        "path": "seasons/08_dia_muertos/dia_muertos_especial_04.jpg",
+        "description": "Tierno alebrije artesanal acompañado de mariposas monarca y flores de cempasúchil."
+      },
+      {
+        "id": "dia_muertos_especial_05",
+        "title": "Calaveritas de Azúcar y Papel Picado",
+        "character": "especial",
+        "category": "Día de Muertos",
+        "path": "seasons/08_dia_muertos/dia_muertos_especial_05.jpg",
+        "description": "Dos alegres calaveritas de azúcar decoradas sobre platito festivo con veladoras, cempasúchil y papel picado."
       }
     ],
     "navidad": [
