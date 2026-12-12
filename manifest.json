@@ -2,7 +2,7 @@
   "version": 1,
   "app": "Lele y Juanito Colorear México",
   "base_cdn": "https://zygnoleleyjuanito.github.io/lele-juanito-assets/",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-12",
   "seasons": {
     "reyes_magos": [
       {
@@ -144,6 +144,46 @@
         "category": "Primavera",
         "path": "seasons/03_primavera/primavera_especial_02.jpg",
         "description": "Canasta artesanal mexicana repleta de flores de primavera, colibríes y mariposas."
+      },
+      {
+        "id": "primavera_juanito_02",
+        "title": "Juanito Cazando Mariposas con Red",
+        "character": "juanito",
+        "category": "Primavera",
+        "path": "seasons/03_primavera/primavera_juanito_02.jpg",
+        "description": "Juanito corriendo alegremente por el prado con su red entre mariposas monarca y tulipanes."
+      },
+      {
+        "id": "primavera_lele_03",
+        "title": "Lele Sembrando Girasoles",
+        "character": "lele",
+        "category": "Primavera",
+        "path": "seasons/03_primavera/primavera_lele_03.jpg",
+        "description": "Muñeca Lele sembrando alegres girasoles en macetas de barro con una tierna catarina."
+      },
+      {
+        "id": "primavera_especial_03",
+        "title": "Lele y Juanito en Bicicleta de Flores",
+        "character": "especial",
+        "category": "Primavera",
+        "path": "seasons/03_primavera/primavera_especial_03.jpg",
+        "description": "Lele y Juanito paseando en bicicleta clásica con canasta llena de flores de primavera."
+      },
+      {
+        "id": "primavera_juanito_03",
+        "title": "Juanito y el Nido de Pajaritos",
+        "character": "juanito",
+        "category": "Primavera",
+        "path": "seasons/03_primavera/primavera_juanito_03.jpg",
+        "description": "Juanito admirando un tierno nido con pajaritos recién nacidos en una rama florida."
+      },
+      {
+        "id": "primavera_especial_04",
+        "title": "Lele y Juanito con Conejitos de Primavera",
+        "character": "especial",
+        "category": "Primavera",
+        "path": "seasons/03_primavera/primavera_especial_04.jpg",
+        "description": "Lele y Juanito jugando en la pradera con dos tiernos conejitos entre flores y canasta primaveral."
       }
     ],
     "dia_nino": [
