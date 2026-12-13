@@ -2,7 +2,7 @@
   "version": 1,
   "app": "Lele y Juanito Colorear México",
   "base_cdn": "https://zygnoleleyjuanito.github.io/lele-juanito-assets/",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "seasons": {
     "reyes_magos": [
       {
@@ -226,6 +226,46 @@
         "category": "Día del Niño",
         "path": "seasons/04_dia_nino/dia_nino_especial_02.jpg",
         "description": "Lele y Juanito festejando bajo una piñata de siete picos con dulces, paletas y tambor."
+      },
+      {
+        "id": "dia_nino_juanito_02",
+        "title": "Juanito Volando un Papalote",
+        "character": "juanito",
+        "category": "Día del Niño",
+        "path": "seasons/04_dia_nino/dia_nino_juanito_02.jpg",
+        "description": "Juanito volando alegremente un tradicional papalote mexicano entre nubes y estrellas."
+      },
+      {
+        "id": "dia_nino_lele_03",
+        "title": "Lele Saltando la Cuerda",
+        "character": "lele",
+        "category": "Día del Niño",
+        "path": "seasons/04_dia_nino/dia_nino_lele_03.jpg",
+        "description": "Muñeca Lele saltando la cuerda felizmente rodeada de estrellitas y serpentinas."
+      },
+      {
+        "id": "dia_nino_juanito_03",
+        "title": "Juanito con Avioncito de Madera",
+        "character": "juanito",
+        "category": "Día del Niño",
+        "path": "seasons/04_dia_nino/dia_nino_juanito_03.jpg",
+        "description": "Juanito jugando con su avioncito de madera, bloques y pelota bajo las estrellas."
+      },
+      {
+        "id": "dia_nino_especial_03",
+        "title": "Lele y Juanito con Pastel y Regalos",
+        "character": "especial",
+        "category": "Día del Niño",
+        "path": "seasons/04_dia_nino/dia_nino_especial_03.jpg",
+        "description": "Lele y Juanito celebrando con un pastel de fiesta, regalos, globos y papel picado."
+      },
+      {
+        "id": "dia_nino_especial_04",
+        "title": "Lele y Juanito con Helados y Paletas",
+        "character": "especial",
+        "category": "Día del Niño",
+        "path": "seasons/04_dia_nino/dia_nino_especial_04.jpg",
+        "description": "Lele y Juanito disfrutando un rico barquillo de helado y una paleta bajo banderines festivos."
       }
     ],
     "dia_madres": [
