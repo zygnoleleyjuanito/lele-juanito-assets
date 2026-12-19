@@ -2,7 +2,7 @@
   "version": 1,
   "app": "Lele y Juanito Colorear México",
   "base_cdn": "https://zygnoleleyjuanito.github.io/lele-juanito-assets/",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-19",
   "seasons": {
     "reyes_magos": [
       {
@@ -358,6 +358,46 @@
         "category": "Día del Padre",
         "path": "seasons/06_dia_padre/dia_padre_especial_02.jpg",
         "description": "Caja de sorpresa con moño artesanal para papá."
+      },
+      {
+        "id": "dia_padre_lele_01",
+        "title": "Lele Dibujando para Papá",
+        "character": "lele",
+        "category": "Día del Padre",
+        "path": "seasons/06_dia_padre/dia_padre_lele_01.jpg",
+        "description": "Muñeca Lele dibujando con crayolas una tarjeta con corazón y bigote para papá."
+      },
+      {
+        "id": "dia_padre_lele_02",
+        "title": "Lele y Papá Charro Bailando",
+        "character": "lele",
+        "category": "Día del Padre",
+        "path": "seasons/06_dia_padre/dia_padre_lele_02.jpg",
+        "description": "Muñeca Lele bailando alegremente de la mano con papá vestido de charro entre notas musicales."
+      },
+      {
+        "id": "dia_padre_juanito_04",
+        "title": "Juanito y Papá Pescando Juntos",
+        "character": "juanito",
+        "category": "Día del Padre",
+        "path": "seasons/06_dia_padre/dia_padre_juanito_04.jpg",
+        "description": "Juanito y su papá con sombreros disfrutando una tarde tranquila de pesca con pececito y cubeta."
+      },
+      {
+        "id": "dia_padre_especial_03",
+        "title": "Lele y Juanito en Carne Asada con Papá",
+        "character": "especial",
+        "category": "Día del Padre",
+        "path": "seasons/06_dia_padre/dia_padre_especial_03.jpg",
+        "description": "Lele y Juanito llevando tacos mientras papá asa elotes con su mandil festivo."
+      },
+      {
+        "id": "dia_padre_especial_04",
+        "title": "Medalla y Corbata de Súper Papá",
+        "character": "especial",
+        "category": "Día del Padre",
+        "path": "seasons/06_dia_padre/dia_padre_especial_04.jpg",
+        "description": "Lele y Juanito entregando una gran medalla de estrella y corbata con bigote para papá."
       }
     ],
     "dia_muertos": [
