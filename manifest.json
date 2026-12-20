@@ -2,7 +2,7 @@
   "version": 1,
   "app": "Lele y Juanito Colorear México",
   "base_cdn": "https://zygnoleleyjuanito.github.io/lele-juanito-assets/",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "seasons": {
     "reyes_magos": [
       {
@@ -564,6 +564,46 @@
         "category": "Vacaciones de Verano",
         "path": "seasons/07_verano/verano_especial_04.jpg",
         "description": "Lele y Juanito compartiendo deliciosas aguas frescas de horchata, jamaica y limón."
+      },
+      {
+        "id": "verano_lele_01",
+        "title": "Lele con Paleta de Sandía y Sombrilla",
+        "character": "lele",
+        "category": "Vacaciones de Verano",
+        "path": "seasons/07_verano/verano_lele_01.jpg",
+        "description": "Muñeca Lele disfrutando una rebanada fresca de sandía bajo su sombrilla de playa con conchitas y estrella de mar."
+      },
+      {
+        "id": "verano_lele_02",
+        "title": "Lele Recogiendo Conchitas en la Playa",
+        "character": "lele",
+        "category": "Vacaciones de Verano",
+        "path": "seasons/07_verano/verano_lele_02.jpg",
+        "description": "Muñeca Lele caminando por la orilla del mar con su cubetita llena de conchitas y caracoles marinos."
+      },
+      {
+        "id": "verano_juanito_02",
+        "title": "Juanito Surfeando las Olas",
+        "character": "juanito",
+        "category": "Vacaciones de Verano",
+        "path": "seasons/07_verano/verano_juanito_02.jpg",
+        "description": "Juanito con su sombrero de palma y guayabera surfeando alegremente una ola junto a un delfín sonriente."
+      },
+      {
+        "id": "verano_especial_05",
+        "title": "Lele y Juanito en Fogata de Campamento",
+        "character": "especial",
+        "category": "Vacaciones de Verano",
+        "path": "seasons/07_verano/verano_especial_05.jpg",
+        "description": "Lele y Juanito acampando bajo la luna y las estrellas mientras tostan bombones alrededor de la fogata."
+      },
+      {
+        "id": "verano_especial_06",
+        "title": "Lele y Juanito en Lanchita de Remos",
+        "character": "especial",
+        "category": "Vacaciones de Verano",
+        "path": "seasons/07_verano/verano_especial_06.jpg",
+        "description": "Lele y Juanito remando felices en una lanchita de madera sobre el lago entre nenúfares y un patito."
       }
     ],
     "mes_patrio": [
