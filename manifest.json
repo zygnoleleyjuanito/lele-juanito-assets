@@ -2,7 +2,7 @@
   "version": 1,
   "app": "Lele y Juanito Colorear México",
   "base_cdn": "https://zygnoleleyjuanito.github.io/lele-juanito-assets/",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-26",
   "seasons": {
     "reyes_magos": [
       {
@@ -646,6 +646,46 @@
         "category": "Mes Patrio",
         "path": "seasons/07_mes_patrio/mes_patrio_especial_02.jpg",
         "description": "Celebración mexicana con tacos, molcajete, agua fresca, sombrero charro, maracas, matraca y piñata."
+      },
+      {
+        "id": "mes_patrio_juanito_02",
+        "title": "Juanito Tocando la Trompeta de Mariachi",
+        "character": "juanito",
+        "category": "Mes Patrio",
+        "path": "seasons/07_mes_patrio/mes_patrio_juanito_02.jpg",
+        "description": "Juanito vestido de charro tocando alegres notas musicales con su trompeta entre estrellitas festivas."
+      },
+      {
+        "id": "mes_patrio_lele_03",
+        "title": "Lele Tocando las Maracas",
+        "character": "lele",
+        "category": "Mes Patrio",
+        "path": "seasons/07_mes_patrio/mes_patrio_lele_03.jpg",
+        "description": "Muñeca Lele agitando alegremente un par de maracas artesanales bajo guirnaldas de papel picado."
+      },
+      {
+        "id": "mes_patrio_juanito_03",
+        "title": "Juanito Tocando el Tambor Patrio",
+        "character": "juanito",
+        "category": "Mes Patrio",
+        "path": "seasons/07_mes_patrio/mes_patrio_juanito_03.jpg",
+        "description": "Juanito marchando con entusiasmo mientras toca un tambor festivo rodeado de serpentinas y notas."
+      },
+      {
+        "id": "mes_patrio_especial_03",
+        "title": "Lele y Juanito en Trajinera Mexicana",
+        "character": "especial",
+        "category": "Mes Patrio",
+        "path": "seasons/07_mes_patrio/mes_patrio_especial_03.jpg",
+        "description": "Lele y Juanito paseando felices en una tradicional trajinera adornada con arco floral y papel picado."
+      },
+      {
+        "id": "mes_patrio_especial_04",
+        "title": "Lele y Juanito con Elote, Rehilete y Bandera",
+        "character": "especial",
+        "category": "Mes Patrio",
+        "path": "seasons/07_mes_patrio/mes_patrio_especial_04.jpg",
+        "description": "Lele disfrutando un elote y un rehilete junto a Juanito ondeando la bandera bajo papel picado."
       }
     ]
   }
