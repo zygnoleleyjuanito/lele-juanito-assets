@@ -2,7 +2,7 @@
   "version": 1,
   "app": "Lele y Juanito Colorear México",
   "base_cdn": "https://zygnoleleyjuanito.github.io/lele-juanito-assets/",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "seasons": {
     "reyes_magos": [
       {
@@ -52,6 +52,46 @@
         "category": "Reyes Magos",
         "path": "seasons/01_reyes_magos/reyes_magos_especial_06.jpg",
         "description": "Hermosa piñata mexicana tradicional de estrella con siete picos."
+      },
+      {
+        "id": "reyes_magos_lele_01",
+        "title": "Lele con su Zapato y Cartita para los Reyes",
+        "character": "lele",
+        "category": "Reyes Magos",
+        "path": "seasons/01_reyes_magos/reyes_magos_lele_01.jpg",
+        "description": "Muñeca Lele colocando su zapatito tradicional junto a su cartita con estrella y un regalito de Reyes."
+      },
+      {
+        "id": "reyes_magos_lele_02",
+        "title": "Lele Partiendo la Rosca de Reyes",
+        "character": "lele",
+        "category": "Reyes Magos",
+        "path": "seasons/01_reyes_magos/reyes_magos_lele_02.jpg",
+        "description": "Muñeca Lele feliz partiendo una tradicional Rosca de Reyes acompañada de chocolate caliente con molinillo."
+      },
+      {
+        "id": "reyes_magos_juanito_01",
+        "title": "Juanito con Corona de Reyes y Regalo",
+        "character": "juanito",
+        "category": "Reyes Magos",
+        "path": "seasons/01_reyes_magos/reyes_magos_juanito_01.jpg",
+        "description": "Juanito luciendo una corona festiva de Rey Mago mientras sostiene un regalo bajo la Estrella de Belén."
+      },
+      {
+        "id": "reyes_magos_juanito_02",
+        "title": "Juanito con Camello de Juguete y Regalos",
+        "character": "juanito",
+        "category": "Reyes Magos",
+        "path": "seasons/01_reyes_magos/reyes_magos_juanito_02.jpg",
+        "description": "Juanito jugando alegremente con su camello de juguete, un trompo tradicional y los regalos de los Reyes Magos."
+      },
+      {
+        "id": "reyes_magos_especial_07",
+        "title": "Lele y Juanito Enviando Globo de Deseos",
+        "character": "especial",
+        "category": "Reyes Magos",
+        "path": "seasons/01_reyes_magos/reyes_magos_especial_07.jpg",
+        "description": "Lele y Juanito enviando un globo festivo con su cartita hacia la Estrella de Belén en víspera de Reyes."
       }
     ],
     "amor_amistad": [
